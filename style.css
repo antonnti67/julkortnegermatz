@@ -1,0 +1,67 @@
+
+/* Hela hemsidan */
+body {
+    background: linear-gradient(to bottom, #064e3b, #022c22);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Själva julkortet */
+.julkort {
+    background-color: #b91c1c;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 20px;
+    border: 5px solid gold;
+    box-shadow: 0 0 20px black;
+}
+
+/* Rubriken */
+h1 {
+    font-size: 45px;
+    color: gold;
+}
+
+/* Underrubrik */
+h2 {
+    font-size: 22px;
+}
+
+/* Text */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Knappen */
+button {
+    background-color: gold;
+    color: darkred;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: white;
+}
+
+/* Julgranen */
+.julgran {
+    font-size: 100px;
+    margin: 20px;
+}
+
+/* Sidfoten */
+footer {
+    margin-top: 30px;
+    font-size: 18px;
+    color: gold;
+}
